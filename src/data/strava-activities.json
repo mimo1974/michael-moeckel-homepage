@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21147496956,
+		"name": "MyWhoosh ITT League 🥇",
+		"date": "2026-11-27T21:30:19Z",
+		"distanceKm": 33.3,
+		"avgSpeedKmh": 34.1,
+		"avgHeartRate": null,
+		"avgWatts": 263,
+		"normalizedPower": 296,
+		"movingTimeMinutes": 59,
+		"mapImage": null
+	},
+	{
 		"id": 21136373212,
 		"name": "Back in  🇩🇪  🏃🚶 10kg 🎒",
 		"date": "2026-11-26T18:00:48Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 88,
-		"mapImage": null
-	},
-	{
-		"id": 21039945011,
-		"name": "Nachschlag - 30/20 📊 - der Terminator vorhin nach 10min war doch etwas kurz 😀",
-		"date": "2026-11-18T21:31:28Z",
-		"distanceKm": 8.5,
-		"avgSpeedKmh": 24.9,
-		"avgHeartRate": 134,
-		"avgWatts": 267,
-		"normalizedPower": 291,
-		"movingTimeMinutes": 20,
 		"mapImage": null
 	}
 ]
