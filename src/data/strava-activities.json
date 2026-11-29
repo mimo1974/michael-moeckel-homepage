@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21158860531,
+		"name": "BreathWork 🧘 + Kraft 🏋️ + Rotlichtpanel 🔴",
+		"date": "2026-11-28T20:01:26Z",
+		"distanceKm": 0,
+		"avgSpeedKmh": 0,
+		"avgHeartRate": null,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 50,
+		"mapImage": null
+	},
+	{
 		"id": 21147496956,
 		"name": "MyWhoosh ITT League 🥇",
 		"date": "2026-11-27T21:30:19Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 93,
-		"mapImage": null
-	},
-	{
-		"id": 21126012380,
-		"name": "🇩🇰  Aarhus Work",
-		"date": "2026-11-25T08:12:31Z",
-		"distanceKm": 11.8,
-		"avgSpeedKmh": 8,
-		"avgHeartRate": 125,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 88,
 		"mapImage": null
 	}
 ]
