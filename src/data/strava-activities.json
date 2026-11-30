@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21170693213,
+		"name": "Zwift - Group Ride: Cheesecake for Breakfast (C) - 135min@L2b",
+		"date": "2026-11-29T18:23:43Z",
+		"distanceKm": 88.6,
+		"avgSpeedKmh": 34.7,
+		"avgHeartRate": 135,
+		"avgWatts": 222,
+		"normalizedPower": 229,
+		"movingTimeMinutes": 153,
+		"mapImage": null
+	},
+	{
 		"id": 21158860531,
 		"name": "BreathWork 🧘 + Kraft 🏋️ + Rotlichtpanel 🔴",
 		"date": "2026-11-28T20:01:26Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 263,
 		"normalizedPower": 296,
 		"movingTimeMinutes": 59,
-		"mapImage": null
-	},
-	{
-		"id": 21136373212,
-		"name": "Back in  🇩🇪  🏃🚶 10kg 🎒",
-		"date": "2026-11-26T18:00:48Z",
-		"distanceKm": 11.1,
-		"avgSpeedKmh": 7.2,
-		"avgHeartRate": 130,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 93,
 		"mapImage": null
 	}
 ]
