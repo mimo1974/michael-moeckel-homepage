@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21189001796,
+		"name": "🚶 🏃 10kg 🎒 🌞",
+		"date": "2026-12-01T11:47:09Z",
+		"distanceKm": 7.3,
+		"avgSpeedKmh": 5.6,
+		"avgHeartRate": 107,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 77,
+		"mapImage": null
+	},
+	{
 		"id": 21170693213,
 		"name": "Zwift - Group Ride: Cheesecake for Breakfast (C) - 135min@L2b",
 		"date": "2026-11-29T18:23:43Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 50,
-		"mapImage": null
-	},
-	{
-		"id": 21147496956,
-		"name": "MyWhoosh ITT League 🥇",
-		"date": "2026-11-27T21:30:19Z",
-		"distanceKm": 33.3,
-		"avgSpeedKmh": 34.1,
-		"avgHeartRate": null,
-		"avgWatts": 263,
-		"normalizedPower": 296,
-		"movingTimeMinutes": 59,
 		"mapImage": null
 	}
 ]
