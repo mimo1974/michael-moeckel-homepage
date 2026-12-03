@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21201926403,
+		"name": "EAA/MCT 🥥 ☕ speed 🏃🌞",
+		"date": "2026-12-02T13:06:07Z",
+		"distanceKm": 4.4,
+		"avgSpeedKmh": 12.7,
+		"avgHeartRate": 160,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 21,
+		"mapImage": null
+	},
+	{
 		"id": 21189001796,
 		"name": "🚶 🏃 10kg 🎒 🌞",
 		"date": "2026-12-01T11:47:09Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 222,
 		"normalizedPower": 229,
 		"movingTimeMinutes": 153,
-		"mapImage": null
-	},
-	{
-		"id": 21158860531,
-		"name": "BreathWork 🧘 + Kraft 🏋️ + Rotlichtpanel 🔴",
-		"date": "2026-11-28T20:01:26Z",
-		"distanceKm": 0,
-		"avgSpeedKmh": 0,
-		"avgHeartRate": null,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 50,
 		"mapImage": null
 	}
 ]
