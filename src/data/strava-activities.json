@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21254346639,
+		"name": "🏃 base -  Euch einen schönen  🕯️🕯️Advent",
+		"date": "2026-12-06T19:44:09Z",
+		"distanceKm": 5.6,
+		"avgSpeedKmh": 10.2,
+		"avgHeartRate": 153,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 33,
+		"mapImage": null
+	},
+	{
 		"id": 21201926403,
 		"name": "EAA/MCT 🥥 ☕ speed 🏃🌞",
 		"date": "2026-12-02T13:06:07Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 77,
-		"mapImage": null
-	},
-	{
-		"id": 21170693213,
-		"name": "Zwift - Group Ride: Cheesecake for Breakfast (C) - 135min@L2b",
-		"date": "2026-11-29T18:23:43Z",
-		"distanceKm": 88.6,
-		"avgSpeedKmh": 34.7,
-		"avgHeartRate": 135,
-		"avgWatts": 222,
-		"normalizedPower": 229,
-		"movingTimeMinutes": 153,
 		"mapImage": null
 	}
 ]
