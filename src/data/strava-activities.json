@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21335977240,
+		"name": "Zwift - HWBTWTDWH - Hard Work Beats Talent When Talent Doesn't Work Hard 😅",
+		"date": "2026-12-13T18:32:50Z",
+		"distanceKm": 31.7,
+		"avgSpeedKmh": 19.9,
+		"avgHeartRate": 107,
+		"avgWatts": 264,
+		"normalizedPower": 278,
+		"movingTimeMinutes": 95,
+		"mapImage": null
+	},
+	{
 		"id": 21254346639,
 		"name": "🏃 base -  Euch einen schönen  🕯️🕯️Advent",
 		"date": "2026-12-06T19:44:09Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 21,
-		"mapImage": null
-	},
-	{
-		"id": 21189001796,
-		"name": "🚶 🏃 10kg 🎒 🌞",
-		"date": "2026-12-01T11:47:09Z",
-		"distanceKm": 7.3,
-		"avgSpeedKmh": 5.6,
-		"avgHeartRate": 107,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 77,
 		"mapImage": null
 	}
 ]
