@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21403285075,
+		"name": "C2 🚣  10000m",
+		"date": "2026-12-19T21:13:37Z",
+		"distanceKm": 10,
+		"avgSpeedKmh": 12.7,
+		"avgHeartRate": null,
+		"avgWatts": 122,
+		"normalizedPower": 122,
+		"movingTimeMinutes": 47,
+		"mapImage": null
+	},
+	{
 		"id": 21335977240,
 		"name": "Zwift - HWBTWTDWH - Hard Work Beats Talent When Talent Doesn't Work Hard 😅",
 		"date": "2026-12-13T18:32:50Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 33,
-		"mapImage": null
-	},
-	{
-		"id": 21201926403,
-		"name": "EAA/MCT 🥥 ☕ speed 🏃🌞",
-		"date": "2026-12-02T13:06:07Z",
-		"distanceKm": 4.4,
-		"avgSpeedKmh": 12.7,
-		"avgHeartRate": 160,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 21,
 		"mapImage": null
 	}
 ]
