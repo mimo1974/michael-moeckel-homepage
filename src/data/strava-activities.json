@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21436668427,
+		"name": "Train  - 🇫🇷  Col du Galibier 📊 4x5min@L4 + 5min@L4➡️ L5",
+		"date": "2026-12-22T20:12:48Z",
+		"distanceKm": 23.1,
+		"avgSpeedKmh": 19.1,
+		"avgHeartRate": 137,
+		"avgWatts": 243,
+		"normalizedPower": 271,
+		"movingTimeMinutes": 73,
+		"mapImage": null
+	},
+	{
 		"id": 21403285075,
 		"name": "C2 🚣  10000m",
 		"date": "2026-12-19T21:13:37Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 264,
 		"normalizedPower": 278,
 		"movingTimeMinutes": 95,
-		"mapImage": null
-	},
-	{
-		"id": 21254346639,
-		"name": "🏃 base -  Euch einen schönen  🕯️🕯️Advent",
-		"date": "2026-12-06T19:44:09Z",
-		"distanceKm": 5.6,
-		"avgSpeedKmh": 10.2,
-		"avgHeartRate": 153,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 33,
 		"mapImage": null
 	}
 ]
