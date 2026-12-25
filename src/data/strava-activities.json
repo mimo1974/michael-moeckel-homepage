@@ -1,5 +1,29 @@
 [
 	{
+		"id": 21457761163,
+		"name": "🚶🚶🚶🚶 🌟 🎄🤶",
+		"date": "2026-12-24T15:34:42Z",
+		"distanceKm": 2.6,
+		"avgSpeedKmh": 3.3,
+		"avgHeartRate": null,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 47,
+		"mapImage": null
+	},
+	{
+		"id": 21456349550,
+		"name": "Frohes Fest ❤️🤶🎄🕯️🕯️🕯️🕯️💪",
+		"date": "2026-12-24T09:40:59Z",
+		"distanceKm": 0,
+		"avgSpeedKmh": 0,
+		"avgHeartRate": null,
+		"avgWatts": null,
+		"normalizedPower": null,
+		"movingTimeMinutes": 135,
+		"mapImage": null
+	},
+	{
 		"id": 21436668427,
 		"name": "Train  - 🇫🇷  Col du Galibier 📊 4x5min@L4 + 5min@L4➡️ L5",
 		"date": "2026-12-22T20:12:48Z",
@@ -9,30 +33,6 @@
 		"avgWatts": 243,
 		"normalizedPower": 271,
 		"movingTimeMinutes": 73,
-		"mapImage": null
-	},
-	{
-		"id": 21403285075,
-		"name": "C2 🚣  10000m",
-		"date": "2026-12-19T21:13:37Z",
-		"distanceKm": 10,
-		"avgSpeedKmh": 12.7,
-		"avgHeartRate": null,
-		"avgWatts": 122,
-		"normalizedPower": 122,
-		"movingTimeMinutes": 47,
-		"mapImage": null
-	},
-	{
-		"id": 21335977240,
-		"name": "Zwift - HWBTWTDWH - Hard Work Beats Talent When Talent Doesn't Work Hard 😅",
-		"date": "2026-12-13T18:32:50Z",
-		"distanceKm": 31.7,
-		"avgSpeedKmh": 19.9,
-		"avgHeartRate": 107,
-		"avgWatts": 264,
-		"normalizedPower": 278,
-		"movingTimeMinutes": 95,
 		"mapImage": null
 	}
 ]
