@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21462056991,
+		"name": "Zwift - Arches National Park in Video L2a",
+		"date": "2026-12-25T09:41:37Z",
+		"distanceKm": 20.3,
+		"avgSpeedKmh": 25.4,
+		"avgHeartRate": null,
+		"avgWatts": 215,
+		"normalizedPower": 218,
+		"movingTimeMinutes": 48,
+		"mapImage": null
+	},
+	{
 		"id": 21457761163,
 		"name": "🚶🚶🚶🚶 🌟 🎄🤶",
 		"date": "2026-12-24T15:34:42Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 135,
-		"mapImage": null
-	},
-	{
-		"id": 21436668427,
-		"name": "Train  - 🇫🇷  Col du Galibier 📊 4x5min@L4 + 5min@L4➡️ L5",
-		"date": "2026-12-22T20:12:48Z",
-		"distanceKm": 23.1,
-		"avgSpeedKmh": 19.1,
-		"avgHeartRate": 137,
-		"avgWatts": 243,
-		"normalizedPower": 271,
-		"movingTimeMinutes": 73,
 		"mapImage": null
 	}
 ]
