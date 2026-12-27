@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21473123147,
+		"name": "Zwift - Group Ride: Rapha Festive 500 Ride 🎄🤶 - L2a➡️ L2b  - Nüchtern",
+		"date": "2026-12-26T10:12:44Z",
+		"distanceKm": 100.9,
+		"avgSpeedKmh": 38.2,
+		"avgHeartRate": null,
+		"avgWatts": 221,
+		"normalizedPower": 226,
+		"movingTimeMinutes": 159,
+		"mapImage": null
+	},
+	{
 		"id": 21462056991,
 		"name": "Zwift - Arches National Park in Video L2a",
 		"date": "2026-12-25T09:41:37Z",
@@ -21,18 +33,6 @@
 		"avgWatts": null,
 		"normalizedPower": null,
 		"movingTimeMinutes": 47,
-		"mapImage": null
-	},
-	{
-		"id": 21456349550,
-		"name": "Frohes Fest ❤️🤶🎄🕯️🕯️🕯️🕯️💪",
-		"date": "2026-12-24T09:40:59Z",
-		"distanceKm": 0,
-		"avgSpeedKmh": 0,
-		"avgHeartRate": null,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 135,
 		"mapImage": null
 	}
 ]
