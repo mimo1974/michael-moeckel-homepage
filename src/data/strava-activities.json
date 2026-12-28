@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21490515250,
+		"name": "Zwift - Group Ride: JETT Monday Morning Ride (2.5~3.0w/kg)  (B)",
+		"date": "2026-12-27T20:59:26Z",
+		"distanceKm": 26.7,
+		"avgSpeedKmh": 34.5,
+		"avgHeartRate": null,
+		"avgWatts": 202,
+		"normalizedPower": 205,
+		"movingTimeMinutes": 46,
+		"mapImage": null
+	},
+	{
 		"id": 21473123147,
 		"name": "Zwift - Group Ride: Rapha Festive 500 Ride 🎄🤶 - L2a➡️ L2b  - Nüchtern",
 		"date": "2026-12-26T10:12:44Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 215,
 		"normalizedPower": 218,
 		"movingTimeMinutes": 48,
-		"mapImage": null
-	},
-	{
-		"id": 21457761163,
-		"name": "🚶🚶🚶🚶 🌟 🎄🤶",
-		"date": "2026-12-24T15:34:42Z",
-		"distanceKm": 2.6,
-		"avgSpeedKmh": 3.3,
-		"avgHeartRate": null,
-		"avgWatts": null,
-		"normalizedPower": null,
-		"movingTimeMinutes": 47,
 		"mapImage": null
 	}
 ]
