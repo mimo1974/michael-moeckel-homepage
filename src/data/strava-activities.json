@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21523970781,
+		"name": "◾ SwSp-Training 51min@300W ⚡🔦",
+		"date": "2026-12-30T15:19:31Z",
+		"distanceKm": 31.7,
+		"avgSpeedKmh": 36.1,
+		"avgHeartRate": 127,
+		"avgWatts": 295,
+		"normalizedPower": 301,
+		"movingTimeMinutes": 53,
+		"mapImage": null
+	},
+	{
 		"id": 21490515250,
 		"name": "Zwift - Group Ride: JETT Monday Morning Ride (2.5~3.0w/kg)  (B)",
 		"date": "2026-12-27T20:59:26Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 221,
 		"normalizedPower": 226,
 		"movingTimeMinutes": 159,
-		"mapImage": null
-	},
-	{
-		"id": 21462056991,
-		"name": "Zwift - Arches National Park in Video L2a",
-		"date": "2026-12-25T09:41:37Z",
-		"distanceKm": 20.3,
-		"avgSpeedKmh": 25.4,
-		"avgHeartRate": null,
-		"avgWatts": 215,
-		"normalizedPower": 218,
-		"movingTimeMinutes": 48,
 		"mapImage": null
 	}
 ]
