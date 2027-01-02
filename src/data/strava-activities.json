@@ -1,5 +1,17 @@
 [
 	{
+		"id": 21549343068,
+		"name": "Happy new year Euch Allen 😘",
+		"date": "2027-01-01T19:53:48Z",
+		"distanceKm": 29.9,
+		"avgSpeedKmh": 22.3,
+		"avgHeartRate": 136,
+		"avgWatts": 264,
+		"normalizedPower": 280,
+		"movingTimeMinutes": 80,
+		"mapImage": null
+	},
+	{
 		"id": 21523970781,
 		"name": "◾ SwSp-Training 51min@300W ⚡🔦",
 		"date": "2026-12-30T15:19:31Z",
@@ -21,18 +33,6 @@
 		"avgWatts": 202,
 		"normalizedPower": 205,
 		"movingTimeMinutes": 46,
-		"mapImage": null
-	},
-	{
-		"id": 21473123147,
-		"name": "Zwift - Group Ride: Rapha Festive 500 Ride 🎄🤶 - L2a➡️ L2b  - Nüchtern",
-		"date": "2026-12-26T10:12:44Z",
-		"distanceKm": 100.9,
-		"avgSpeedKmh": 38.2,
-		"avgHeartRate": null,
-		"avgWatts": 221,
-		"normalizedPower": 226,
-		"movingTimeMinutes": 159,
 		"mapImage": null
 	}
 ]
